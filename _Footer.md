@@ -24,3 +24,7 @@ Anaconda
 R Studio 
 Spyder
 ————————————————————————————————
+ 
+
+**autora **
+**Cassandra Espinosa Rascon**
