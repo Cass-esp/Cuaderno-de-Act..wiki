@@ -14,3 +14,13 @@ ESTE ES EL CUADERNO DONDE SE CONTINUARÁ CON LA INTRODUCCIÓN
 2- Pandas
 3- Pytorch
 4- Numpy
+
+> 
+***
+Herramienta de ciencia de datos 
+————————————————————————————————
+Jupyter Notebooks
+Anaconda 
+R Studio 
+Spyder
+————————————————————————————————
